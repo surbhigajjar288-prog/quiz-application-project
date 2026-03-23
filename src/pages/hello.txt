@@ -1,0 +1,242 @@
+{
+    "Courses":[
+        {
+            "courseId":1,
+            "CourseName":"HTML",
+            "image":"",
+            "questions":[
+{
+    "id":1,
+    "question":"what does HTML stands  for ...",
+    "option1":"Hyper Text Markup Language",
+    "option2":"High Text Machine Language",
+    "option3":"Hyperlinks  and  Text Markup Language",
+    "option4":"Home Tool Markup Language",
+    "currectAnswer":"Hyper Text Markup Language"
+    
+},
+{
+     "id":2,
+    "question":"Which tag is used to Create a Hyperlink in HTML?",
+    "option1":"<link>",
+    "option2":"<a>",
+    "option3":"<href>",
+    "option4":"<url>",
+    "currectAnswer":"<a>"
+},
+{
+    "id":3,
+    "question":"Which HTML tag is used to innsert an image ?",
+    "option1":"<image>",
+    "option2":"<img>",
+    "option3":"<src>",
+    "option4":"<picture",
+    "currectAnswer":"<img>"
+    
+},{
+    "id":4,
+    "question":"which  tag is used  to create an unordered list ?",
+    "option1":"<ol>",
+    "option2":"<li>",
+    "option3":"<ul>",
+    "option4":"<list>",
+    "currectAnswer":"<ul>"
+    
+},{
+    "id":5,
+    "question":"which  attibute is used to  provide an alternative text for an  image ?",
+    "option1":"title",
+    "option2":"src",
+    "option3":"alt",
+    "option4":"href",
+    "currectAnswer":"alt"
+    
+},{
+    "id":6,
+    "question":"which  tag  is used for the  largest heading ?",
+    "option1":"<h4>",
+    "option2":"<h6>",
+    "option3":"<h1>",
+    "option4":"<h3>",
+    "currectAnswer":"<h1>"
+    
+},{
+    "id":7,
+    "question":"which tag is used to breack a line ?",
+    "option1":"<lb>",
+    "option2":"<breack>",
+    "option3":"<br>",
+    "option4":"<hr>",
+    "currectAnswer":"<br>"
+    
+},{
+    "id":8,
+    "question":"where is the correct place to include css inn HTML ?",
+    "option1":"<body>",
+    "option2":"<head>",
+    "option3":"<HTML>",
+    "option4":"<title>",
+    "currectAnswer":"<head>"
+    
+},{
+    "id":9,
+    "question":"which HTML element is used to create a table  row ?",
+    "option1":"<td>",
+    "option2":"<th>",
+    "option3":"<tr>",
+    "option4":"<table>",
+    "currectAnswer":"<tr>"
+    
+},{
+    "id":10,
+    "question":"which HTML  tag is used  to  create a form",
+    "option1":"<input>",
+    "option2":"<form>",
+    "option3":"<textarea>",
+    "option4":"<button>",
+    "currectAnswer":"<form>"
+    
+},{
+    "id":11,
+    "question":"which  HTML attribute is used to speciy that an input field must be field out ?",
+    "option1":"required",
+    "option2":"validate",
+    "option3":"placeholder",
+    "option4":"important",
+    "currectAnswer":"required"
+    
+},{
+    "id":12,
+    "question":"what is the purpose of the data-* attribute in HTML?",
+    "option1":"to store server-side data",
+    "option2":"to store custom data private to the page or application",
+    "option3":"to create database fields",
+    "option4":"to style elementts",
+    "currectAnswer":"to store custom data private to the page or application"
+    
+},{
+    "id":13,
+    "question":"which HTML element is used to draw graphics vi scripting?",
+    "option1":"<svg>",
+    "option2":"<canvas>",
+    "option3":"<graphic>",
+    "option4":"<draw>",
+    "currectAnswer":"<canvas>"
+    
+},{
+    "id":14,
+    "question":"which semtic tag is used to define navigation links?",
+    "option1":"<menu>",
+    "option2":"<nav>",
+    "option3":"<selection>",
+    "option4":"<aside>",
+    "currectAnswer":"<nav>"
+    
+},{
+    "id":15,
+    "question":"which HTML element is  used for embedding video contant?",
+    "option1":"<media>",
+    "option2":"<movie>",
+    "option3":"<video>",
+    "option4":"<embed>",
+    "currectAnswer":"<video>"
+    
+}
+]
+        },
+          {
+            "courseId":2,
+            "CourseName":"CSS",
+            "image":"",
+            "questions":[
+{
+    "id":1,
+    "question":"which css property controls the  stacking order of elements?",
+    "option1":"position",
+    "option2":"z-index",
+    "option3":"overflow",
+    "option4":"display",
+    "currectAnswer":"z-index"
+    
+},
+{
+     "id":2,
+    "question":"which value of position removes the element from normal document flow?",
+    "option1":"relative",
+    "option2":"static",
+    "option3":"absolute",
+    "option4":"sticky",
+    "currectAnswer":"absolute"
+},
+{
+    "id":3,
+    "question":"what ddoes display:none; do?",
+    "option1":"hides element but keeps spece",
+    "option2":"maks element transparent",
+    "option3":"removes element and its space",
+    "option4":"disables element",
+    "currectAnswer":"removes element and its space"
+    
+},{
+    "id":4,
+    "question":"which css unit is relative to the root element?",
+    "option1":"em",
+    "option2":"%",
+    "option3":"px",
+    "option4":"rem",
+    "currectAnswer":"rem"
+    
+}
+    ]
+    }
+]
+}
+-----------------------------------------------------------------------------------------
+import React from 'react'
+import { NavLink } from 'react-router-dom'
+import "../CSS/Navbar.css"
+
+
+const Navbar = () => {
+  return (
+ 
+    <nav className="navbar navbar-expand-lg bg-body-tertiary" >
+  <div className="container-fluid">
+   
+    <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="/navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span className="navbar-toggler-icon"></span>
+    </button>
+    <div className="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul className="navbar-nav me-auto mb-2 mb-lg-0" >
+        <li className="nav-item">
+          <NavLink className="nav-link active" aria-current="page" to="/"  >Home</NavLink>
+        </li>
+       
+        <li className="nav-item">
+          <NavLink className="nav-link"  to="/about">About</NavLink>
+        </li>
+         <li className="nav-item">
+          <NavLink className="nav-link"  to="/contact">Contact</NavLink>
+        </li>
+         <li className="nav-item">
+          <NavLink className="nav-link"   to="/faq">FAQ</NavLink>
+        </li>
+         <li className="nav-item">
+          <NavLink className="nav-link"  to="/feedback">Feedback</NavLink>
+        </li>
+         
+         <li className="nav-item">
+          <NavLink className="nav-link"  to="/service">Service</NavLink>
+        </li>
+      
+      </ul>
+   
+    </div>
+  </div>
+</nav>
+    
+    
+  )
+}
+
+export default Navbar

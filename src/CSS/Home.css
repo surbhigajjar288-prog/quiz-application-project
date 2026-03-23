@@ -1,0 +1,54 @@
+body{
+     background: #ffffff;
+     margin: 20px;
+     padding: 20px;
+     color: black;
+
+}
+h3{
+ margin: 10px;
+ padding: 10px;
+ 
+}
+
+img{
+    margin: 5px;
+    padding: 5px;
+
+}
+
+.card {
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+.hero {
+  text-align: center;
+  padding: 15px;
+  color: rgb(72, 56, 154);
+  border-radius: 10px;
+}
+button {
+  padding: 8px 15px;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084298;
+}

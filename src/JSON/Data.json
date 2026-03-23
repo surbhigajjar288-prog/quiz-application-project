@@ -1,0 +1,38 @@
+{
+    "Courses":[
+        {
+            "courseId":1,
+            "CourseName":"HTML",
+            "image":"",
+            "questions":[
+{
+    "id":1,
+    "question":"what does HTML stands  for ...",
+    "option1":"Hyper Text Markup Language",
+    "option2":"High Text Machine Language",
+    "option3":"Hyperlinks  and  Text Markup Language",
+    "option4":"Home Tool Markup Language",
+    "currectAnswer":"Hyper Text Markup Language"
+    
+},
+{
+     "id":2,
+    "question":"Which tag is used to Create a Hyperlink in HTML?",
+    "option1":"<link>",
+    "option2":"<a>",
+    "option3":"<href>",
+    "option4":"<url>",
+    "currectAnswer":"<a>"
+},
+{
+    "id":3,
+    "question":"Which HTML tag is used to innsert an image ?",
+    "option1":"<image>",
+    "option2":"<img>",
+    "option3":"<src>",
+    "option4":"<picture",
+    "currectAnswer":"<img>"
+    
+}
+            ]}
+    ]}
